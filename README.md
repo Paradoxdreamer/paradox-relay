@@ -1,42 +1,55 @@
 # Paradox Relay
 
-Kerberos relay toolkit focused on unconstrained delegation abuse and related attacks.
+Kerberos relay and unconstrained delegation abuse toolkit (krbrelayx).
+
+Paradox operator kit.
 
 **Upstream:** [dirkjanm/krbrelayx](https://github.com/dirkjanm/krbrelayx)
 
 ---
 
-## What it does
+## Files
 
-- Kerberos relay attacks
-- Unconstrained delegation abuse
-- Tools for printing, DNS, and other relay scenarios
-- Pairs extremely well with Impacket and Responder
+| File | Purpose |
+|------|---------|
+| `install-linux.sh` | Clone + dependency install |
+| `install-termux.sh` | Termux helper |
+| `README.md` | This file |
 
 ---
 
-## Install
+## Quick Start (Linux)
 
 ```bash
-git clone https://github.com/dirkjanm/krbrelayx.git
+git clone https://github.com/Paradoxdreamer/paradox-relay.git
+cd paradox-relay
+chmod +x install-linux.sh
+./install-linux.sh
+
 cd krbrelayx
-pip install -r requirements.txt
+# examples:
+# python3 printerbug.py
+# python3 addspn.py
+# python3 dnstool.py
+# python3 krbrelayx.py
 ```
-
-Works on Linux and Termux (Python).
-
----
-
-## Common Flow
-
-Often used with:
-- Responder / ntlmrelayx for initial access
-- Then krbrelayx for Kerberos-specific escalation paths
 
 ---
 
 ## Notes
 
-Advanced AD attack tooling. Requires solid understanding of Kerberos and delegation.
+Advanced Active Directory tool. Requires good understanding of Kerberos and network position.  
+Pairs well with Impacket and Responder.
 
-Use responsibly and only with authorization.
+Use only with proper authorization.
+
+---
+
+## Paradox Collection
+
+- Paradox Sovereign → Havoc
+- Paradox Alloy → Sliver
+- Paradox Phantom → Evilginx
+- Paradox Oracle → BloodHound
+- Paradox Poison → Responder
+- **Paradox Relay** → krbrelayx (this)
